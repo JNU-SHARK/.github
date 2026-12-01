@@ -80,7 +80,7 @@
 
   <rect x="78" y="412" width="880" height="388" rx="28" fill="#10182a" stroke="#25334f"/>
   <text x="112" y="466" class="section-title">近一年提交热力图 · 947 次</text>
-  <rect x="112" y="510" width="12" height="12" rx="3" fill="#1b5e6d" opacity="0.96"><title>2025-11-30: 4 commits</title></rect>
+  <rect x="112" y="510" width="12" height="12" rx="3" fill="#172033" opacity="0.96"><title>2025-11-30: 0 commits</title></rect>
 <rect x="112" y="525" width="12" height="12" rx="3" fill="#1b5e6d" opacity="0.96"><title>2025-12-01: 2 commits</title></rect>
 <rect x="112" y="540" width="12" height="12" rx="3" fill="#1b5e6d" opacity="0.96"><title>2025-12-02: 3 commits</title></rect>
 <rect x="112" y="555" width="12" height="12" rx="3" fill="#172033" opacity="0.96"><title>2025-12-03: 0 commits</title></rect>
@@ -445,7 +445,8 @@
 <rect x="877" y="585" width="12" height="12" rx="3" fill="#1b5e6d" opacity="0.96"><title>2026-11-27: 1 commits</title></rect>
 <rect x="877" y="600" width="12" height="12" rx="3" fill="#1b5e6d" opacity="0.96"><title>2026-11-28: 2 commits</title></rect>
 <rect x="892" y="510" width="12" height="12" rx="3" fill="#1b5e6d" opacity="0.96"><title>2026-11-29: 3 commits</title></rect>
-<rect x="892" y="525" width="12" height="12" rx="3" fill="#172033" opacity="0.96"><title>2026-11-30: 0 commits</title></rect>
+<rect x="892" y="525" width="12" height="12" rx="3" fill="#1b5e6d" opacity="0.96"><title>2026-11-30: 4 commits</title></rect>
+<rect x="892" y="540" width="12" height="12" rx="3" fill="#172033" opacity="0.96"><title>2026-12-01: 0 commits</title></rect>
   <text x="112" y="666" class="tiny">少</text>
   <rect x="150" y="649" width="17" height="17" rx="4" fill="#172033"/>
   <rect x="178" y="649" width="17" height="17" rx="4" fill="#1b5e6d"/>
@@ -464,7 +465,7 @@
     <circle cx="1050" cy="499" r="11" fill="#52f0b4" opacity="0.95"/>
     <text x="1050" y="505" class="rank" text-anchor="middle">1</text>
     <text x="1074" y="504" class="row-name">ggllzz04</text>
-    <text x="1416" y="504" class="row-value" text-anchor="end">408 次</text>
+    <text x="1416" y="504" class="row-value" text-anchor="end">409 次</text>
   </g>
 
   <g>
@@ -480,7 +481,7 @@
     <circle cx="1050" cy="569" r="11" fill="#52f0b4" opacity="0.95"/>
     <text x="1050" y="575" class="rank" text-anchor="middle">3</text>
     <text x="1074" y="574" class="row-name">tearncolour</text>
-    <text x="1416" y="574" class="row-value" text-anchor="end">69 次</text>
+    <text x="1416" y="574" class="row-value" text-anchor="end">65 次</text>
   </g>
   <rect x="990" y="616" width="484" height="184" rx="28" fill="#10182a" stroke="#25334f"/>
   <text x="1028" y="658" class="section-title">项目提交排行</text>
@@ -492,7 +493,7 @@
     <circle cx="1050" cy="703" r="11" fill="#5db7ff" opacity="0.95"/>
     <text x="1050" y="709" class="rank" text-anchor="middle">1</text>
     <text x="1074" y="708" class="row-name">.github</text>
-    <text x="1416" y="708" class="row-value" text-anchor="end">154 次</text>
+    <text x="1416" y="708" class="row-value" text-anchor="end">155 次</text>
   </g>
 
   <g>
